@@ -33,7 +33,8 @@ ORDER_DATA_2 = {
     "comment": "Курьер - Страдалец!"
 }
 
-class Url: 
-    MAIN_PAGE = 'https://qa-scooter.education-services.ru'
-    ORDER_PAGE = 'https://qa-scooter.education-services.ru/order'
+class Url:
+    BASE_URL = 'https://qa-scooter.education-services.ru'
+    MAIN_PAGE = f'{BASE_URL}/'
+    ORDER_PAGE = f'{BASE_URL}/order'
     YANDEX_PAGE = 'https://yandex.kz'

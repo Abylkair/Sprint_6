@@ -73,3 +73,7 @@ class BasePage:
     def wait_for_url(self, url_part):
         "Подождать загрузки URL, в котором содержится искомый фрагмент"
         self.wait.until(ec.url_contains(url_part))
+
+    def get_current_url(self):
+        "Получить текущий URL страницы"
+        return self.driver.current_url
